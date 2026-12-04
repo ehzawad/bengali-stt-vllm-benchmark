@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vllm-sf-transcription"
+version = "0.1.0"
+description = "vLLM 0.34 general plugin: the /v1/audio/transcriptions endpoint decodes audio with soundfile"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Emrul Hasan Zawad (ehzawad)"}]
+
+[project.entry-points."vllm.general_plugins"]
+sf_transcription = "vllm_sf_transcription:register"
+
+[tool.setuptools]
+py-modules = ["vllm_sf_transcription"]

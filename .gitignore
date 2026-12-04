@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+bench/config.env
+bench/plugins/sf_transcription/build/
+*.egg-info/

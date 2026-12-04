@@ -1,0 +1,6 @@
+590dbd48a2cccec96617b4617ee3bdf233c60fa2fc3ebfdb3d375e4b580bb018  Rumble-2-Flash-bn/model.safetensors
+4e1561ad1f1636e275c7b4d17235448580799f837683f2cc892debf0e33648d5  Rumble-2-Flash-bn-FP8/model.safetensors
+629ba379c0973b826ce047bd2ae3060aab9213af8e988284606076530e1a4fa4  Voxtral-Mini-Slim-bn/consolidated.safetensors
+704f695504516ffdd30fc93c115f455b24d381cdd1cc22f8b15bcbaf32777806  Voxtral-Mini-Slim-bn-NVFP4/consolidated.safetensors
+2d92fc5c8bc57192733e515d8adb3755de4e860417d28830f12c8ed215cfb416  tugstugi-whisper-medium/model.safetensors
+ee93d91956d7645cbfd32c680881c0e23fe822638170b0ef242af4467dc22dfd  tugstugi-whisper-medium-ct2-fp16/model.bin

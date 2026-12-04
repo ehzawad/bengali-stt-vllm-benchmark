@@ -1,0 +1,86 @@
+[
+ {
+  "name": "real_f_atithi",
+  "tag": "f_atithi",
+  "url": "https://commons.wikimedia.org/wiki/File:অতিথি_-_রবীন্দ্রনাথ_ঠাকুর.ogg",
+  "title": "অতিথি - রবীন্দ্রনাথ ঠাকুর",
+  "channel": "Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "upload_date": null,
+  "orig_sha256_when_fetched": "7e76e5f1c5ea37b0318afa4bb720b4b87c097cf1da03f4a0053398710ca8d25e",
+  "orig_seconds": 3901.528,
+  "audio16k_frames": 62424442,
+  "audio16k_wav_sha256": "8950728897d974548206cf61f09dfb90ff1102ed854b00ca2d25c1452b82b1a8",
+  "trim_keep_first_frames": 62424442,
+  "audio16k_trim_wav_sha256": "8950728897d974548206cf61f09dfb90ff1102ed854b00ca2d25c1452b82b1a8",
+  "reference": {
+   "ref": "atithi",
+   "source": "rabindra-rachanabali.nltr.org (Rabindranath Tagore, অতিথি; public domain)",
+   "fetch": "fetch_nltr.py 1906 atithi",
+   "sha256": "230b757559ef9df970d36b8b4098b77bca7f05f0f3e5c8814c76947a9043f62e"
+  }
+ },
+ {
+  "name": "real_f_monihara",
+  "tag": "f_monihara",
+  "url": "https://commons.wikimedia.org/wiki/File:মণিহারা_-_রবীন্দ্রনাথ_ঠাকুর.ogg",
+  "title": "মণিহারা - রবীন্দ্রনাথ ঠাকুর",
+  "channel": "Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "upload_date": null,
+  "orig_sha256_when_fetched": "5565b13e1a095222cd15dd00ce8098939bd8bc5ed3da80e6e576dcd4f56824fd",
+  "orig_seconds": 3516.501,
+  "audio16k_frames": 56264011,
+  "audio16k_wav_sha256": "42d141b096982317f1d6360b25a3b07d6e11bae39323778a2d39eaa4397116fc",
+  "trim_keep_first_frames": 56264011,
+  "audio16k_trim_wav_sha256": "42d141b096982317f1d6360b25a3b07d6e11bae39323778a2d39eaa4397116fc",
+  "reference": {
+   "ref": "monihara",
+   "source": "rabindra-rachanabali.nltr.org (Rabindranath Tagore, মণিহারা; public domain)",
+   "fetch": "fetch_nltr.py 2726 monihara",
+   "sha256": "3fb535ccb35c128aa2191c0f6382b786db28398269d91c43ac636c0a740fc467"
+  }
+ },
+ {
+  "name": "real_m_chander",
+  "tag": "m_chander",
+  "url": "https://www.youtube.com/watch?v=rK_zxtMxAyA",
+  "title": "চাঁদের পাহাড় 1/5 | বিভূতিভূষণ বন্দ্যোপাধ্যায় | Bibhutibhushan Bandyopadhyay | Golpokothon by Kollol",
+  "channel": "গল্পকথন by কল্লোল",
+  "licence": "YouTube upload, all rights reserved by the uploader (not redistributed)",
+  "upload_date": "2021-05-20",
+  "orig_sha256_when_fetched": "f64b15c10ab375b99999cee8145e311dd53d69101f0e004774879a6ffd73f2b2",
+  "orig_seconds": 2592.938,
+  "audio16k_frames": 41487000,
+  "audio16k_wav_sha256": "7cdae904a192d1edc0360f7144f94443f2cd4c29c0702d6dbec4912fc2ea3a01",
+  "trim_keep_first_frames": 41487000,
+  "audio16k_trim_wav_sha256": "7cdae904a192d1edc0360f7144f94443f2cd4c29c0702d6dbec4912fc2ea3a01",
+  "reference": {
+   "ref": "chander",
+   "source": "bn.wikisource.org, index চাঁদের পাহাড়.djvu pages 8-110 (Bibhutibhushan Bandyopadhyay)",
+   "fetch": "fetch_ws.py 'চাঁদের পাহাড়.djvu' 8 110 chander.txt",
+   "sha256": "60880663de5f6131f0f342af5f20be4cb91f4beb55ef663b574a7fe493f6e50f"
+  }
+ },
+ {
+  "name": "real_m_pather",
+  "tag": "m_pather",
+  "url": "https://www.youtube.com/watch?v=WJ073Vf9lTY",
+  "title": "পথের পাঁচালী ( পর্ব- ১) | Bibhutibhushan Bandyopadhyay | Pather Panchali | Bengali Classics by Arnab",
+  "channel": "Bengali Classics By Arnab",
+  "licence": "YouTube upload, all rights reserved by the uploader (not redistributed)",
+  "upload_date": "2022-05-20",
+  "orig_sha256_when_fetched": "7d9f7741c84dbe1e891e9e16bb7c3ed089adc490e44ad27bce8089ffe52a172a",
+  "orig_seconds": 3906.572,
+  "audio16k_frames": 62505146,
+  "audio16k_wav_sha256": "9c556cbfa996006253125d2267f09b290be79a241ca79b5db94172e402f14baa",
+  "trim_keep_first_frames": 62465856,
+  "audio16k_trim_wav_sha256": "2e54cffa30090871220e3a51981e4192d6042fa8df94c140944e69504488587e",
+  "reference": {
+   "ref": "pather",
+   "source": "bn.wikisource.org, index পথের পাঁচালী.djvu pages 7-120 (Bibhutibhushan Bandyopadhyay)",
+   "fetch": "fetch_ws.py 'পথের পাঁচালী.djvu' 7 120 pather.txt",
+   "sha256": "f1b9fe96687695db40f970b4ee69368e340744b9fbdc72e6b48e8b45b0eb22e9"
+  }
+ }
+]

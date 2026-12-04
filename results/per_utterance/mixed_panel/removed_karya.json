@@ -1,0 +1,484 @@
+{
+ "what": "148 clips of the mixed panel from Karya's sanmati-stories corpus were removed from every per-utterance file of this set: their licence (Karya Public License, KPL BY-NC-SA-FS) does not fit a public release of transcripts. The published mixed_panel numbers were computed on all 1,917 clips. To keep the published point WER / CER recomputable, this file keeps their ids (rows) and, per model, the summed view-D counts of the removed clips: D_totals = [word errors, reference words, char errors, reference chars]. score_accuracy.py adds them to the shipped clips' counts; the bootstrap intervals need the per-clip counts and are not recomputable.",
+ "n": 148,
+ "stratum": "in_read",
+ "source": "Karya, sanmati-stories (Hugging Face: karya/sanmati-stories)",
+ "D_totals": {
+  "R16": [
+   774,
+   2909,
+   2408,
+   16434
+  ],
+  "R8": [
+   780,
+   2909,
+   2420,
+   16434
+  ],
+  "VS16": [
+   824,
+   2909,
+   2426,
+   16434
+  ],
+  "VS4": [
+   819,
+   2909,
+   2443,
+   16434
+  ],
+  "TW": [
+   884,
+   2909,
+   2535,
+   16434
+  ]
+ },
+ "rows": [
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00006-of-00183_T-831.MT-2170551.MTA-1222363f7b49445ba253dd4a8230cc2b.A-562950053867312.W-64073.K-recording.R-beabcd0caa9ce6ed"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00006-of-00183_T-831.MT-2170551.MTA-2693f4f3cbd841eebaed20b638c752a1.A-562950054134819.W-110651.K-recording.R-835c0bfc061951d3"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00007-of-00183_T-831.MT-2170551.MTA-541aa9a0f60544b0b3e4ee20029a25e0.A-562950053953539.W-94907.K-recording.R-b2ea989ef0bbb7d1"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00007-of-00183_T-831.MT-2170551.MTA-862e30f6110e4f1d82096490a66072b2.A-562950054056219.W-106948.K-recording.R-89b8cb16414c31e7"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00007-of-00183_T-831.MT-2170551.MTA-9ed0bba50dcf4334b288e990f82805c6.A-562950054070627.W-90384.K-recording.R-b74816f91e12f945"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00007-of-00183_T-831.MT-2170551.MTA-e50262e49ddc47f9a6cfd62e06524185.A-562950054078513.W-106625.K-recording.R-ad5f9f8bf1543c95"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00007-of-00183_T-831.MT-2170551.MTA-f5ce5d6d14cb4de8bb0677ffbed025e6.A-562950053708047.W-18579.K-recording.R-8707c045ddc2c3da"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00009-of-00183_T-831.MT-2170555.MTA-057920383f634d07ae89a6a3eda89136.A-562950054078513.W-106625.K-recording.R-b437937c014ac7b5"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00009-of-00183_T-831.MT-2170555.MTA-1161d52d71e84a74999d6f35b94af7b1.A-562950054134819.W-110651.K-recording.R-be8cad29b82632a6"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00009-of-00183_T-831.MT-2170555.MTA-48b2e301b817477594e9ee361e713458.A-562950053867312.W-64073.K-recording.R-a1c0ca4b8a28666c"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00010-of-00183_T-831.MT-2170555.MTA-5a5a7b364411463c8c841fa2a3008277.A-562950054070627.W-90384.K-recording.R-8a094bb6dbbc2d38"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00010-of-00183_T-831.MT-2170555.MTA-7abeca8246164c36a6848fc5cb331b5d.A-562950053708047.W-18579.K-recording.R-92cc6fc35377a60a"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00010-of-00183_T-831.MT-2170555.MTA-8d077019857f46778c691cec633653f9.A-562950054056219.W-106948.K-recording.R-b66f53891cb8771d"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00010-of-00183_T-831.MT-2170555.MTA-f5818bcf464a45bdb0e6145fb2c1fb06.A-562950053953539.W-94907.K-recording.R-a5cae4218d2bb75f"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00012-of-00183_T-831.MT-2170559.MTA-2c42164e80664cdda324aa52e7e37a4a.A-562950054078513.W-106625.K-recording.R-a434ea2e2b673603"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00012-of-00183_T-831.MT-2170559.MTA-2f994d53beef438ea4d1225a3553fc51.A-562950054070627.W-90384.K-recording.R-a49500d93f2ca15e"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00012-of-00183_T-831.MT-2170559.MTA-4f5b1e79e89d4ace80538d8a206f89db.A-562950053708047.W-18579.K-recording.R-a3656d32489f8255"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00013-of-00183_T-831.MT-2170559.MTA-bfdcb8823c4b4590a55b1dc1cabec14d.A-562950054056219.W-106948.K-recording.R-a6df638756447e45"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00013-of-00183_T-831.MT-2170559.MTA-cb9d3cc8139445428b382423f1b7ea71.A-562950054134819.W-110651.K-recording.R-9fb068e5009ceeb2"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00013-of-00183_T-831.MT-2170559.MTA-e7f6bb8726f84271ac109a1776cf0be4.A-562950053867312.W-64073.K-recording.R-843bbcf4e11405bb"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00021-of-00183_T-832.MT-2170821.MTA-012e545446ab40b58079e26a985d7769.A-562950053867351.W-64073.K-recording.R-ba6d90438a21b780"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00021-of-00183_T-832.MT-2170821.MTA-29fd7da74eff4cdbbf9bad3efa9eafa5.A-562950054134869.W-110651.K-recording.R-a0a7f611e886df71"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00021-of-00183_T-832.MT-2170821.MTA-495c56b51b8a40d6869b286a4ac7caca.A-562950054072915.W-90384.K-recording.R-8f93c596501fa11d"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00021-of-00183_T-832.MT-2170821.MTA-761d6f9ac1d041bcbbf5751c58c1fe86.A-562950054056804.W-106948.K-recording.R-b94f141ba757232f"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00021-of-00183_T-832.MT-2170821.MTA-8c61840201574af9b75593d35bc36a94.A-562950053708707.W-18579.K-recording.R-bf832eb539437cdd"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00022-of-00183_T-832.MT-2170821.MTA-9b4bdbbf5028449ebd4badabd70676a0.A-562950054079351.W-106625.K-recording.R-86f0ab3f5446009e"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00022-of-00183_T-832.MT-2170821.MTA-b7f2aa0a9979451f9065636528584997.A-562950053953642.W-94907.K-recording.R-98e4cc715e35bcda"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00022-of-00183_T-832.MT-2170822.MTA-080b7c3dc34f491daa5304f328b00380.A-562950053708707.W-18579.K-recording.R-8f38b8ee541f0011"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00022-of-00183_T-832.MT-2170822.MTA-17ee3384e1704901bbe32bf01bbb53f5.A-562950054072915.W-90384.K-recording.R-a256057e3ceb4d02"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00022-of-00183_T-832.MT-2170822.MTA-1aa7b8cc1b0f4605bd53373d1a02b1f6.A-562950054056804.W-106948.K-recording.R-a22540550e85e47e"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00023-of-00183_T-832.MT-2170822.MTA-9e2ff06068f34fb2b4a4c99329716bc2.A-562950053867351.W-64073.K-recording.R-96b03b74f7c16cbd"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00023-of-00183_T-832.MT-2170822.MTA-c642fecbd31b402ebab0297bf1b6dc0b.A-562950054134869.W-110651.K-recording.R-bc34c8a983315f7e"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00023-of-00183_T-832.MT-2170822.MTA-d056bb703f8742c9bfa24e44b9f4b9ae.A-562950053953642.W-94907.K-recording.R-9ff4baf1447d758d"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00023-of-00183_T-832.MT-2170822.MTA-e7ac02ba3d124cffbcd7acbaa98ee75f.A-562950054079351.W-106625.K-recording.R-a296e0154dff52fa"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00027-of-00183_T-832.MT-2170829.MTA-1a0013d5facc46b6ac4dca82586e4115.A-562950054088806.W-106432.K-recording.R-9a1b4dc0c5854135"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00027-of-00183_T-832.MT-2170829.MTA-2370998f2ae3467d84a048620896655c.A-562950053708452.W-18585.K-recording.R-9b4e9d62c569947b"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00027-of-00183_T-832.MT-2170829.MTA-7cd656b00acd46ec811a99406c5d8700.A-562950053903062.W-78630.K-recording.R-a0fa6ebc0227a563"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00027-of-00183_T-832.MT-2170829.MTA-cf1cd43df1944b29b6effee2efb8e5dd.A-562950054101301.W-107255.K-recording.R-841515533b73e9be"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00038-of-00183_T-832.MT-2170846.MTA-37da659921d24adeafeefe8b0c4d2a81.A-562950053708452.W-18585.K-recording.R-8a6b27036207162b"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00038-of-00183_T-832.MT-2170846.MTA-85a75415586d40dab77bfe7e89028a8b.A-562950054101301.W-107255.K-recording.R-88cc904270f358d0"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00038-of-00183_T-832.MT-2170846.MTA-88a5ae53b0534e7e9e9f8a2986a9bbc6.A-562950053903062.W-78630.K-recording.R-9b0dadffe8bed86a"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00039-of-00183_T-832.MT-2170846.MTA-df1dea1501f0472a9db3bc6d59420026.A-562950054088806.W-106432.K-recording.R-801b520821853370"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00052-of-00183_T-833.MT-2170517.MTA-0f785d0394214cb3b0cee24c687c97c5.A-562950053903505.W-78630.K-recording.R-a0ab58d94a2f7062"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00052-of-00183_T-833.MT-2170517.MTA-1d605b58e267419f8a32391ee1afb954.A-562950054101657.W-107255.K-recording.R-8bacd77f21102eb3"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00052-of-00183_T-833.MT-2170517.MTA-1e20e475ddef4dd5a029a5729de5dc4c.A-562950054089234.W-106432.K-recording.R-b558571a4c17b035"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00052-of-00183_T-833.MT-2170517.MTA-262a0e540c6b4f4fb2e6b6e6acfecf60.A-562950053709123.W-18585.K-recording.R-b95d78029f8e6d6d"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00063-of-00183_T-833.MT-2170534.MTA-692c881bc668403eb725c3c0cec5fba1.A-562950054101657.W-107255.K-recording.R-bc6d1620cf0e6f5f"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00063-of-00183_T-833.MT-2170534.MTA-7d78faeb54194b2984ac18e52569c86b.A-562950053709123.W-18585.K-recording.R-a36c689eee8c66bb"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00063-of-00183_T-833.MT-2170534.MTA-ac7ae8138cf3492b95230c673913437b.A-562950053903505.W-78630.K-recording.R-9d86288b7a3e88ba"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00063-of-00183_T-833.MT-2170534.MTA-bd008d94e9054058ab2cc1430c86976c.A-562950054089234.W-106432.K-recording.R-8e450b75d37a96a6"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00072-of-00183_T-834.MT-2170571.MTA-295dd467594b49f99a286e3e662e7be9.A-562950053709157.W-18585.K-recording.R-8b6219f6bbb5915a"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00072-of-00183_T-834.MT-2170571.MTA-7494e934de464ec2b31a6bdaa0c0f9cb.A-562950054090364.W-106432.K-recording.R-97fd510679e3876e"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00072-of-00183_T-834.MT-2170571.MTA-bc0921f1dda24d30b6dc4e627a7fc87e.A-562950053904933.W-78630.K-recording.R-9035804336dd8d96"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00072-of-00183_T-834.MT-2170571.MTA-cdc957d228c047cd8c142abff3b5ff70.A-562950054101886.W-107255.K-recording.R-b662aec45006e90e"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00078-of-00183_T-834.MT-2170580.MTA-369c66f6ca3848b288677d745befe00a.A-562950053709157.W-18585.K-recording.R-800184753725d64d"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00079-of-00183_T-834.MT-2170580.MTA-57fe8e0c84414ebdb6c63bd43a7e905b.A-562950054101886.W-107255.K-recording.R-9c3e29e93038bf59"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00079-of-00183_T-834.MT-2170580.MTA-ba36f0aebd5548b6be96cb98c3a7e8f1.A-562950054090364.W-106432.K-recording.R-bbf09a460338a56d"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00079-of-00183_T-834.MT-2170580.MTA-ce3a9a243a1e443ea508557bc301dbc1.A-562950053904933.W-78630.K-recording.R-9fb31ac9e438efa5"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00081-of-00183_T-834.MT-2170585.MTA-25e59f50d67a4fb798a2c42a6e8cf7a7.A-562950054101886.W-107255.K-recording.R-899823495ab9a8b0"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00081-of-00183_T-834.MT-2170585.MTA-2901fdb456b74517a55bf68999d8dcc8.A-562950053709157.W-18585.K-recording.R-a7dca2ccb7f9f213"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00081-of-00183_T-834.MT-2170585.MTA-6fa0ed8deb6a46d38bf95e20102ca8de.A-562950053904933.W-78630.K-recording.R-ab2a2bc0981a1ac1"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00082-of-00183_T-834.MT-2170585.MTA-ae350b1b34c5485e8ee10df1cdb8e3cd.A-562950054090364.W-106432.K-recording.R-ac5b34bf6d005638"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00086-of-00183_T-834.MT-2170591.MTA-06479d2c886f4337bbf46705c3d78929.A-562950054090364.W-106432.K-recording.R-a01b8f42c22889fc"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00087-of-00183_T-834.MT-2170591.MTA-6fb10567dc7043fa9a1432234e5a9122.A-562950053904933.W-78630.K-recording.R-9dea8a7816cd3c19"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00087-of-00183_T-834.MT-2170591.MTA-bc292c73876e42a8a47ca5f1b3d92bfb.A-562950053709157.W-18585.K-recording.R-a58e9f2a676ab6e6"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00087-of-00183_T-834.MT-2170591.MTA-dee7e618d1d94e5da132454494a3ddda.A-562950054101886.W-107255.K-recording.R-84ee3981b1f9dd34"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00090-of-00183_T-834.MT-2170596.MTA-293825931bc14c2eb28770343d7ae4ab.A-562950054422993.W-106615.K-recording.R-96c4aa1a3b0d0a18"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00090-of-00183_T-834.MT-2170596.MTA-3891bb72c8864ca8a02e5dc00fa6fb1d.A-562950054107750.W-103634.K-recording.R-aeaf3adeb464e7c4"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00090-of-00183_T-834.MT-2170596.MTA-741270a980d2422d8af117d102acf6f7.A-562950054120522.W-107673.K-recording.R-bdd519943158981b"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00090-of-00183_T-834.MT-2170596.MTA-ae4940feffd144e1aed1a7d4305d4937.A-562950053479003.W-13544.K-recording.R-9cf3a109c016f9b6"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00090-of-00183_T-834.MT-2170596.MTA-b2c044c9da364a239b8ed6362513bcce.A-562950054012754.W-100784.K-recording.R-ba98f79f624eefb9"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00090-of-00183_T-834.MT-2170596.MTA-cd1a659ebc09463cbfa7e0e33bbf7a97.A-562950053530960.W-13502.K-recording.R-953533899bc8fd24"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00090-of-00183_T-834.MT-2170596.MTA-f4f88e43cdff40eab41a947e60abb3fd.A-562950053956027.W-94011.K-recording.R-ba74d0e58479a04e"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00090-of-00183_T-834.MT-2170597.MTA-138489de98c646a6857601ab3a1092bf.A-562950054422993.W-106615.K-recording.R-828ed60cc4f08190"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00091-of-00183_T-834.MT-2170597.MTA-34fa86795dc94184bbbdc27c2159255a.A-562950053956027.W-94011.K-recording.R-bc2f9c488230eeca"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00091-of-00183_T-834.MT-2170597.MTA-524b367c5b1f4e5490efeb9c6e7b8f45.A-562950054012754.W-100784.K-recording.R-81578060612db6fb"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00091-of-00183_T-834.MT-2170597.MTA-afb3bd47ecf741ae80d4b27b3a8ab9ae.A-562950054120522.W-107673.K-recording.R-9c3314c99c08480e"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00091-of-00183_T-834.MT-2170597.MTA-bfb08ab03dba43f88c15fb5d5dbe8d71.A-562950053530960.W-13502.K-recording.R-8428e3ff43bfafd3"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00091-of-00183_T-834.MT-2170597.MTA-cec2928130bc4a468f9913d6bd50fbed.A-562950053479003.W-13544.K-recording.R-a151aea3ec284292"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00091-of-00183_T-834.MT-2170597.MTA-d0693251e1c841358b3985d4831d0bf3.A-562950054107750.W-103634.K-recording.R-8d1724b457663aac"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00104-of-00183_T-835.MT-2170613.MTA-3df637c29a394a149875d89dc05bd072.A-562950053531250.W-13502.K-recording.R-a172b2c6cbb9301f"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00104-of-00183_T-835.MT-2170613.MTA-64298bb2455642639185c8c84248daa2.A-562950054423336.W-106615.K-recording.R-916f5e72405b3ae7"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00104-of-00183_T-835.MT-2170613.MTA-67caa6d0762d44bca9d8daf738b95596.A-562950053956043.W-94011.K-recording.R-835bc645238b1d00"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00104-of-00183_T-835.MT-2170613.MTA-6e8d3e7b6a5b46018362f695001e33a8.A-562950053479113.W-13544.K-recording.R-b042bad46f246997"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00104-of-00183_T-835.MT-2170613.MTA-71405878446f41cf9f0a8ec19b768486.A-562950054085454.W-105775.K-recording.R-88589b5b7121d0c2"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00104-of-00183_T-835.MT-2170613.MTA-7ee5dc9f367f42e0bef7b9c75cd9cede.A-562950054110004.W-103634.K-recording.R-89fc2b24673193ea"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00104-of-00183_T-835.MT-2170613.MTA-9c7c5894e6fc4c9495b19dc377eb36c4.A-562950054120649.W-107673.K-recording.R-b101ccfcd709708c"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00104-of-00183_T-835.MT-2170613.MTA-e944c1eb607b498bae27306bed2f4eea.A-562950054012980.W-100784.K-recording.R-97a7fa934fcf8995"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00118-of-00183_T-836.MT-2170384.MTA-05e93a00a7904f199fb56ad86242a512.A-562950054088500.W-105775.K-recording.R-85621d42de9f5283"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00118-of-00183_T-836.MT-2170384.MTA-0c0c2918a54a4767b7bbf02b41a3e472.A-562950054406464.W-125702.K-recording.R-805de12d6022a30c"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00118-of-00183_T-836.MT-2170384.MTA-35da1615312a4a59beee5df6487a7d2a.A-562950053956065.W-94011.K-recording.R-98dc83b42a7eb405"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00118-of-00183_T-836.MT-2170384.MTA-43c6598bebf74fb9a86d175edfe610e1.A-562950053479472.W-13544.K-recording.R-9dbbdeac8bf4dde0"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00118-of-00183_T-836.MT-2170384.MTA-715ad25492b047f9ac71e4701d1cc029.A-562950054123226.W-107673.K-recording.R-8852d34a4d910c69"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00118-of-00183_T-836.MT-2170384.MTA-bd840b10096644a28463ec398ddf1dc1.A-562950054013131.W-100784.K-recording.R-a49b058f77f4e7e6"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00118-of-00183_T-836.MT-2170384.MTA-d69b61722f894465a6a76cdd433088bb.A-562950053531260.W-13502.K-recording.R-8ad2ade89d1849ba"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00119-of-00183_T-836.MT-2170384.MTA-e9331c9f2a764d99b44f3b60bc6d1dae.A-562950054451669.W-106615.K-recording.R-a27e61aa90addf4c"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00121-of-00183_T-836.MT-2170388.MTA-2cb849864bca4acdade02d59c12db3fc.A-562950054088500.W-105775.K-recording.R-b5b37d6db1c91ce2"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00121-of-00183_T-836.MT-2170388.MTA-320afc163e464766a6b19f48afe02215.A-562950054110336.W-103634.K-recording.R-ac8006e78df7ab66"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00121-of-00183_T-836.MT-2170388.MTA-7cb7e413bcf640e7a35539b5904a792a.A-562950053956065.W-94011.K-recording.R-aeee7b7b157af805"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00121-of-00183_T-836.MT-2170388.MTA-8413ea8f48bd44f8b7ea2fc04234ee89.A-562950054013131.W-100784.K-recording.R-a54f2ed1bf453237"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00122-of-00183_T-836.MT-2170388.MTA-a489b1836d674c168fd4f6baabb25950.A-562950054123226.W-107673.K-recording.R-99ebf4d5a07f711e"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00122-of-00183_T-836.MT-2170388.MTA-a90e99dde29f462cb9fb8367144d555b.A-562950053531260.W-13502.K-recording.R-9f2bdc16591aee53"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00122-of-00183_T-836.MT-2170388.MTA-abbf3c8ff14248448910b1afa3a4f781.A-562950054451669.W-106615.K-recording.R-bb00d40c10e7f1e0"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00122-of-00183_T-836.MT-2170388.MTA-ed7e6cab524842ecb1eb3ce78db2962c.A-562950053479472.W-13544.K-recording.R-8140ea51a25449f2"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00122-of-00183_T-836.MT-2170389.MTA-1840212a1b6b42088561366274ac6e86.A-562950054451669.W-106615.K-recording.R-8ab99d1e2232f2ab"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00122-of-00183_T-836.MT-2170389.MTA-3c6ca42843434af29f998d6ae7669f53.A-562950053479472.W-13544.K-recording.R-bfc1ef93e15d684f"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00122-of-00183_T-836.MT-2170389.MTA-66b43ec3718c40058a1900c0066110a8.A-562950054123226.W-107673.K-recording.R-834083143ff7affa"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00122-of-00183_T-836.MT-2170389.MTA-96721558c2a2450f8fddca60b88ef394.A-562950054013131.W-100784.K-recording.R-a629213b9d305860"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00123-of-00183_T-836.MT-2170389.MTA-9fa5744f3fe34b30a4d5e4bdba051bda.A-562950054088500.W-105775.K-recording.R-85a26f9a8bbce34b"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00123-of-00183_T-836.MT-2170389.MTA-bd82b15fe1ef448eb7c5e3a50150bcd5.A-562950053956065.W-94011.K-recording.R-828292349b4aa358"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00123-of-00183_T-836.MT-2170389.MTA-dee55615f3f647b8b0a5d25654ea44a9.A-562950053531260.W-13502.K-recording.R-b955a39d033f338b"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00123-of-00183_T-836.MT-2170389.MTA-fe3d6f24050540089765c5b2142e7a21.A-562950054110336.W-103634.K-recording.R-84df0f75e0f400b2"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00129-of-00183_T-836.MT-2170399.MTA-02cf667571d3462e9416b094c589265e.A-562950054013131.W-100784.K-recording.R-aa7beea6b9287afe"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00129-of-00183_T-836.MT-2170399.MTA-2b1da24f9adb481f862d6eacef73d3af.A-562950054110336.W-103634.K-recording.R-adaacaaa99511070"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00129-of-00183_T-836.MT-2170399.MTA-59beeb6e3e154b65957d136d0b496799.A-562950054088500.W-105775.K-recording.R-ac730a0fc6b2b665"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00129-of-00183_T-836.MT-2170399.MTA-7506f7d960254496bc6c5abd535fc6d7.A-562950053531260.W-13502.K-recording.R-b900c62b78046b59"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00129-of-00183_T-836.MT-2170399.MTA-8d04deeee15540c29c633ca13c730688.A-562950054123226.W-107673.K-recording.R-92a115fe83f40c83"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00130-of-00183_T-836.MT-2170399.MTA-b385ee849c4e43ee94d505f99c396ed3.A-562950053479472.W-13544.K-recording.R-93d0a4cd4e57b5d3"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00130-of-00183_T-836.MT-2170399.MTA-e16531ce7b5446a284dc9c4a77ba761c.A-562950054451669.W-106615.K-recording.R-addcf73630b4aafa"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00130-of-00183_T-836.MT-2170399.MTA-e2e441a5a05946ae936224166ad5f6e6.A-562950053956065.W-94011.K-recording.R-939ba02fd502db99"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00138-of-00183_T-836.MT-2170410.MTA-02ee5f3253e54080ba6a41544f1c82b1.A-562950054013131.W-100784.K-recording.R-9f22ea0d588804fb"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00138-of-00183_T-836.MT-2170410.MTA-4f3ed34abbf7421989611a6f73f7c521.A-562950053531260.W-13502.K-recording.R-9c6aeb44efde0719"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00138-of-00183_T-836.MT-2170410.MTA-54dc74192e354d599e6f48bdf03f99cf.A-562950053956065.W-94011.K-recording.R-90c2fbc31fb07036"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00138-of-00183_T-836.MT-2170410.MTA-80562c1d6f0448869acec22183eadc02.A-562950053479472.W-13544.K-recording.R-902c75d5f36a5de6"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00138-of-00183_T-836.MT-2170410.MTA-8442f3aa805e43578ea217e3afa3cb30.A-562950054123226.W-107673.K-recording.R-ab8b3e2e44fa5b81"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00138-of-00183_T-836.MT-2170410.MTA-9167ad79677744cab07a5a69cd012ac9.A-562950054451669.W-106615.K-recording.R-a68c327937857735"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00139-of-00183_T-836.MT-2170410.MTA-db207435ebb6456487afa5700a4d1009.A-562950054110336.W-103634.K-recording.R-90c360d4308b48be"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00149-of-00183_T-852.MT-2170638.MTA-375b2f617b694c9388f97f5a67766801.A-562950054070970.W-106625.K-recording.R-8b3577c5af7c5831"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00149-of-00183_T-852.MT-2170638.MTA-397bc1e173aa4ad8b3099001dae1f1a3.A-562950054050816.W-106948.K-recording.R-840078f91ccf7117"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00149-of-00183_T-852.MT-2170638.MTA-72a121e3b74541fda2fb6533d666115c.A-562950053862003.W-64073.K-recording.R-bb2d13ebdc12d9b9"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00149-of-00183_T-852.MT-2170638.MTA-87ff793f6d8646b8832dceafd1966e73.A-562950053708005.W-18579.K-recording.R-b31797cd017e6e8c"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00149-of-00183_T-852.MT-2170638.MTA-94a6bb40678b48969682fb639212ee56.A-562950054060415.W-90384.K-recording.R-bb74a61a05af3ad0"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00149-of-00183_T-852.MT-2170638.MTA-b42b30618d8b48589f52201da8ce3bbb.A-562950053949092.W-94907.K-recording.R-959302eead8b7bf9"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00149-of-00183_T-852.MT-2170638.MTA-bfacabea13374fb49d14ea2d46f037d3.A-562950054133742.W-110651.K-recording.R-a0eaa1fd919e874d"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00153-of-00183_T-852.MT-2170643.MTA-1286a6f4ba7247718a6a6294344b9947.A-562950053708005.W-18579.K-recording.R-9afe03d0e00f0ff5"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00153-of-00183_T-852.MT-2170643.MTA-3abc069b085e4348bf62285002c29219.A-562950053949092.W-94907.K-recording.R-ba5c40dc2ceb5469"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00153-of-00183_T-852.MT-2170643.MTA-40ea84af958d45b09f9b6a3231380c1e.A-562950054070970.W-106625.K-recording.R-b726e95b0d04a35c"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00153-of-00183_T-852.MT-2170643.MTA-4793a2ab909243cab3bc989442d168fa.A-562950053862003.W-64073.K-recording.R-8cda436cb058830c"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00153-of-00183_T-852.MT-2170643.MTA-4a9bbf073f39429eb8418925a57f065d.A-562950054133742.W-110651.K-recording.R-ac77e2af5f7b51d1"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00153-of-00183_T-852.MT-2170643.MTA-5a476eb1ba884089bf5a298a5077db5b.A-562950054060415.W-90384.K-recording.R-b7c9379a1221604c"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00154-of-00183_T-852.MT-2170643.MTA-c8236ababdc14098b19e929b82e37cba.A-562950054050816.W-106948.K-recording.R-b75637531cb065a8"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00175-of-00183_T-852.MT-2170672.MTA-252376343c7c420e9c170f22fdb19d1a.A-562950053862003.W-64073.K-recording.R-95fdcc64273377e8"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00175-of-00183_T-852.MT-2170672.MTA-71aada1b162d49fa99e8487283256996.A-562950054133742.W-110651.K-recording.R-a95d524a65840555"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00175-of-00183_T-852.MT-2170672.MTA-9a433b2f4e4d47df9f94e6b6c0c3b7ec.A-562950054060415.W-90384.K-recording.R-a91fd1f68aa148ab"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00176-of-00183_T-852.MT-2170672.MTA-bb5d8f180eb84d5287d121e696c5af6e.A-562950053708005.W-18579.K-recording.R-9ad6c4bf2c8926ec"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00176-of-00183_T-852.MT-2170672.MTA-c3a3d86fb4294fa1a085932151ce9ca3.A-562950053949092.W-94907.K-recording.R-a6f6b6a8d326607e"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00176-of-00183_T-852.MT-2170672.MTA-f02f9db82a6c4afd979d6878ca9cab77.A-562950054070970.W-106625.K-recording.R-823abf64e2e321ce"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_train-00176-of-00183_T-852.MT-2170672.MTA-f76cdb50061e481980b635b548a48a80.A-562950054050816.W-106948.K-recording.R-a78af68ab8bcfbbd"
+  }
+ ]
+}

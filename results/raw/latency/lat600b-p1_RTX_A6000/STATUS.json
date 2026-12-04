@@ -1,0 +1,10 @@
+{
+ "tag": "lat600b-p1",
+ "arms": "ehzawad/Rumble-2-Flash-bn+tpw:1.313 bengaliAI/tugstugi_bengaliai-asr_whisper-medium tugstugi-whisper-medium-ct2-fp16+beam:4",
+ "blocks": 1,
+ "failed_runs": 0,
+ "invalid_runs": 0,
+ "yielded": 0,
+ "gpu_util": 0.85,
+ "nproc": 4
+}
