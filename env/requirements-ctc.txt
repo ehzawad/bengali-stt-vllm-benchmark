@@ -1,0 +1,10 @@
+# CTC decoders (bench/decode_ctc.py, bench/longform_ctc.py) and data/build/build_fleurs.py; the tested versions.
+# torch: the CPU or the CUDA wheel for your machine (tested: 2.15.0). Scoring uses env/requirements-score.txt.
+torch==2.15.0
+nemo_toolkit[asr]==3.0.0
+transformers==5.27.0
+huggingface_hub==2.7.0
+sentencepiece==0.2.3
+soundfile==0.14.0
+librosa==1.0.1
+numpy==2.5.5

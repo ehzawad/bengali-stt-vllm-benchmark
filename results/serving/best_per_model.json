@@ -1,0 +1,1293 @@
+{
+ "what": "Each model at its best (image 6). One NVIDIA GPU, vLLM 0.34.0, the same CPU and RAM allocation for every arm; OMP_NUM_THREADS=1, VLLM_MAX_AUDIO_PREPROCESS_WORKERS=8, FFmpeg 8.0 shared libraries on the library path, 4 load-generator processes; same workload, levels, 12 s warm-up + 30 s window as the like-for-like run. Screens: one session per lever (levels 1 / 64 / 256), baseline first and last; a lever is kept only with >= +5 % at N=256 and <= 5 % slower N=1 p95. Finals: 2 sessions per arm in A-B-B-A order, each followed by the long-form pass. Peaks move about +-3 % between hosts, so compare arms within this file. VS16 (Slim Voxtral bf16) was measured later in a separate job under the same conditions (vs16_job); VS4 (its NVFP4 build) is kept.",
+ "base_flags": "--api-server-count 2 --renderer-num-workers 4 --max-num-seqs 256 --gpu-memory-utilization 0.85 --no-enable-prefix-caching --mm-processor-cache-gb 0 --media-io-kwargs '{\"audio\": {\"audio_backend\": \"soundfile\"}}', bf16 activations, greedy",
+ "variant_tokens": {
+  "apiN": "--api-server-count N",
+  "mnbtN": "--max-num-batched-tokens N",
+  "rwN": "--renderer-num-workers N",
+  "utilNN": "--gpu-memory-utilization 0.NN",
+  "siN": "--stream-interval N",
+  "kvfp8": "--kv-cache-dtype fp8",
+  "sf": "soundfile-decode plugin (bench/plugins/sf_transcription)",
+  "no sf": "transcription endpoint decodes through FFmpeg (torchcodec)"
+ },
+ "arms": {
+  "R16": {
+   "label": "Rumble bf16",
+   "variant": "api4+mnbt8192+sf",
+   "flags_over_base": [
+    "--api-server-count 4",
+    "--max-num-batched-tokens 8192",
+    "soundfile-decode plugin (bench/plugins/sf_transcription)"
+   ],
+   "note": "",
+   "levels": {
+    "1": {
+     "audio_s_per_s": 162.6,
+     "p50_ms": 66,
+     "p95_ms": 163,
+     "ttft_p50_ms": 33,
+     "reps": [
+      164.1,
+      161.1
+     ],
+     "gpu_util_pct": 60.0,
+     "cpu_cores_api": 0.32,
+     "cpu_cores_engine": 0.83
+    },
+    "4": {
+     "audio_s_per_s": 417.5,
+     "p50_ms": 96,
+     "p95_ms": 271,
+     "ttft_p50_ms": 46,
+     "reps": [
+      420.4,
+      414.6
+     ],
+     "gpu_util_pct": 63.3,
+     "cpu_cores_api": 0.78,
+     "cpu_cores_engine": 1.04
+    },
+    "16": {
+     "audio_s_per_s": 882.8,
+     "p50_ms": 175,
+     "p95_ms": 545,
+     "ttft_p50_ms": 71,
+     "reps": [
+      907.8,
+      857.8
+     ],
+     "gpu_util_pct": 58.2,
+     "cpu_cores_api": 1.46,
+     "cpu_cores_engine": 1.03
+    },
+    "64": {
+     "audio_s_per_s": 1461.7,
+     "p50_ms": 412,
+     "p95_ms": 1355,
+     "ttft_p50_ms": 116,
+     "reps": [
+      1462.5,
+      1460.9
+     ],
+     "gpu_util_pct": 66.4,
+     "cpu_cores_api": 2.19,
+     "cpu_cores_engine": 1.03
+    },
+    "256": {
+     "audio_s_per_s": 1922.2,
+     "p50_ms": 1182,
+     "p95_ms": 4266,
+     "ttft_p50_ms": 165,
+     "reps": [
+      1934.5,
+      1910.0
+     ],
+     "gpu_util_pct": 85.3,
+     "cpu_cores_api": 2.83,
+     "cpu_cores_engine": 1.05
+    }
+   },
+   "peak": {
+    "audio_s_per_s": 1922.2,
+    "n": 256
+   },
+   "sessions": 2,
+   "cgroup_mem_peak_gib": 18.6,
+   "longform": [
+    {
+     "wall_s": 13.8,
+     "rtf": 0.00099,
+     "wer": 20.13,
+     "cer": 5.13,
+     "asr_s": 8.6,
+     "timed": true
+    },
+    {
+     "wall_s": 15.7,
+     "rtf": 0.00113,
+     "wer": 20.11,
+     "cer": 5.13,
+     "asr_s": 8.6,
+     "timed": true
+    }
+   ],
+   "longform_mean_wall_s": 14.8,
+   "headline": true
+  },
+  "TW": {
+   "label": "Whisper",
+   "variant": "mnbt8192+sf",
+   "flags_over_base": [
+    "--max-num-batched-tokens 8192",
+    "soundfile-decode plugin (bench/plugins/sf_transcription)"
+   ],
+   "note": "",
+   "levels": {
+    "1": {
+     "audio_s_per_s": 44.9,
+     "p50_ms": 242,
+     "p95_ms": 564,
+     "ttft_p50_ms": 54,
+     "reps": [
+      44.9,
+      44.9
+     ],
+     "gpu_util_pct": 87.5,
+     "cpu_cores_api": 0.15,
+     "cpu_cores_engine": 0.61
+    },
+    "4": {
+     "audio_s_per_s": 118.0,
+     "p50_ms": 394,
+     "p95_ms": 914,
+     "ttft_p50_ms": 59,
+     "reps": [
+      117.8,
+      118.3
+     ],
+     "gpu_util_pct": 91.3,
+     "cpu_cores_api": 0.32,
+     "cpu_cores_engine": 0.67
+    },
+    "16": {
+     "audio_s_per_s": 211.7,
+     "p50_ms": 826,
+     "p95_ms": 2148,
+     "ttft_p50_ms": 87,
+     "reps": [
+      211.0,
+      212.4
+     ],
+     "gpu_util_pct": 94.0,
+     "cpu_cores_api": 0.43,
+     "cpu_cores_engine": 0.69
+    },
+    "64": {
+     "audio_s_per_s": 278.6,
+     "p50_ms": 2447,
+     "p95_ms": 6356,
+     "ttft_p50_ms": 119,
+     "reps": [
+      277.0,
+      280.1
+     ],
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.56,
+     "cpu_cores_engine": 0.66
+    },
+    "256": {
+     "audio_s_per_s": 311.6,
+     "p50_ms": 7402,
+     "p95_ms": 19376,
+     "ttft_p50_ms": 374,
+     "reps": [
+      314.1,
+      309.1
+     ],
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.61,
+     "cpu_cores_engine": 0.7
+    }
+   },
+   "peak": {
+    "audio_s_per_s": 311.6,
+    "n": 256
+   },
+   "sessions": 2,
+   "cgroup_mem_peak_gib": 15.93,
+   "longform": [
+    {
+     "wall_s": 46.4,
+     "rtf": 0.00333,
+     "wer": 20.36,
+     "cer": 5.14,
+     "asr_s": 41.3,
+     "timed": true
+    },
+    {
+     "wall_s": 47.1,
+     "rtf": 0.00338,
+     "wer": 20.38,
+     "cer": 5.15,
+     "asr_s": 41.4,
+     "timed": true
+    }
+   ],
+   "longform_mean_wall_s": 46.8,
+   "headline": true
+  },
+  "VS16": {
+   "label": "Slim Voxtral bf16",
+   "variant": "mnbt8192+sf",
+   "flags_over_base": [
+    "--max-num-batched-tokens 8192",
+    "soundfile-decode plugin (bench/plugins/sf_transcription)"
+   ],
+   "note": "Voxtral-Mini-Slim-bn bf16, standard (padded) serving; measured in a separate job under the same conditions (see vs16_job)",
+   "levels": {
+    "1": {
+     "audio_s_per_s": 72.3,
+     "p50_ms": 146,
+     "p95_ms": 381,
+     "ttft_p50_ms": 55,
+     "reps": [
+      72.7,
+      72.0
+     ],
+     "gpu_util_pct": 93.6,
+     "cpu_cores_api": 0.12,
+     "cpu_cores_engine": 0.4
+    },
+    "4": {
+     "audio_s_per_s": 166.0,
+     "p50_ms": 240,
+     "p95_ms": 691,
+     "ttft_p50_ms": 65,
+     "reps": [
+      165.6,
+      166.4
+     ],
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.24,
+     "cpu_cores_engine": 0.44
+    },
+    "16": {
+     "audio_s_per_s": 254.3,
+     "p50_ms": 587,
+     "p95_ms": 1896,
+     "ttft_p50_ms": 128,
+     "reps": [
+      254.3,
+      254.3
+     ],
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.3,
+     "cpu_cores_engine": 0.38
+    },
+    "64": {
+     "audio_s_per_s": 300.1,
+     "p50_ms": 1888,
+     "p95_ms": 6535,
+     "ttft_p50_ms": 283,
+     "reps": [
+      293.9,
+      306.3
+     ],
+     "gpu_util_pct": 99.9,
+     "cpu_cores_api": 0.33,
+     "cpu_cores_engine": 0.29
+    },
+    "256": {
+     "audio_s_per_s": 331.2,
+     "p50_ms": 6206,
+     "p95_ms": 20424,
+     "ttft_p50_ms": 885,
+     "reps": [
+      331.9,
+      330.6
+     ],
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.35,
+     "cpu_cores_engine": 0.42
+    }
+   },
+   "peak": {
+    "audio_s_per_s": 331.2,
+    "n": 256
+   },
+   "sessions": 2,
+   "cgroup_mem_peak_gib": 18.21,
+   "longform": [
+    {
+     "wall_s": 38.6,
+     "rtf": 0.00277,
+     "wer": 18.63,
+     "cer": 4.74,
+     "asr_s": 30.1,
+     "timed": true
+    },
+    {
+     "wall_s": 37.4,
+     "rtf": 0.00269,
+     "wer": 18.64,
+     "cer": 4.73,
+     "asr_s": 30.2,
+     "timed": true
+    }
+   ],
+   "longform_mean_wall_s": 38.0,
+   "headline": true
+  },
+  "VS4": {
+   "label": "Slim Voxtral NVFP4",
+   "variant": "mnbt8192+sf",
+   "flags_over_base": [
+    "--max-num-batched-tokens 8192",
+    "soundfile-decode plugin (bench/plugins/sf_transcription)"
+   ],
+   "note": "NVFP4 weights (Marlin W4A16 kernel); qualified build",
+   "levels": {
+    "1": {
+     "audio_s_per_s": 120.8,
+     "p50_ms": 92,
+     "p95_ms": 189,
+     "ttft_p50_ms": 53,
+     "reps": [
+      121.2,
+      120.4
+     ],
+     "gpu_util_pct": 87.4,
+     "cpu_cores_api": 0.21,
+     "cpu_cores_engine": 0.66
+    },
+    "4": {
+     "audio_s_per_s": 216.7,
+     "p50_ms": 188,
+     "p95_ms": 494,
+     "ttft_p50_ms": 73,
+     "reps": [
+      216.5,
+      216.8
+     ],
+     "gpu_util_pct": 98.7,
+     "cpu_cores_api": 0.33,
+     "cpu_cores_engine": 0.58
+    },
+    "16": {
+     "audio_s_per_s": 283.2,
+     "p50_ms": 540,
+     "p95_ms": 1586,
+     "ttft_p50_ms": 195,
+     "reps": [
+      285.6,
+      280.9
+     ],
+     "gpu_util_pct": 99.5,
+     "cpu_cores_api": 0.35,
+     "cpu_cores_engine": 0.41
+    },
+    "64": {
+     "audio_s_per_s": 292.9,
+     "p50_ms": 2014,
+     "p95_ms": 5688,
+     "ttft_p50_ms": 369,
+     "reps": [
+      303.5,
+      282.3
+     ],
+     "gpu_util_pct": 99.8,
+     "cpu_cores_api": 0.35,
+     "cpu_cores_engine": 0.45
+    },
+    "256": {
+     "audio_s_per_s": 316.9,
+     "p50_ms": 6367,
+     "p95_ms": 20904,
+     "ttft_p50_ms": 938,
+     "reps": [
+      315.6,
+      318.1
+     ],
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.35,
+     "cpu_cores_engine": 0.69
+    }
+   },
+   "peak": {
+    "audio_s_per_s": 316.9,
+    "n": 256
+   },
+   "sessions": 2,
+   "cgroup_mem_peak_gib": 15.79,
+   "longform": [
+    {
+     "wall_s": 35.5,
+     "rtf": 0.00255,
+     "wer": 18.67,
+     "cer": 4.73,
+     "asr_s": 30.0,
+     "timed": true
+    },
+    {
+     "wall_s": 41.9,
+     "rtf": 0.00301,
+     "wer": 18.69,
+     "cer": 4.73,
+     "asr_s": 29.8,
+     "timed": true
+    }
+   ],
+   "longform_mean_wall_s": 38.7,
+   "headline": true
+  },
+  "VS4-unpadded": {
+   "label": "Slim Voxtral NVFP4 unpadded",
+   "variant": "mnbt8192+sf",
+   "flags_over_base": [
+    "--max-num-batched-tokens 8192",
+    "soundfile-decode plugin (bench/plugins/sf_transcription)"
+   ],
+   "note": "unpadded serving (a separate vLLM plugin, not in this repository): FAILED its pre-registered accuracy gate (SVQ upper bound +0.25 vs +0.20 limit; 1 new loop clip); not used in any headline claim or image",
+   "levels": {
+    "1": {
+     "audio_s_per_s": 143.9,
+     "p50_ms": 72,
+     "p95_ms": 185,
+     "ttft_p50_ms": 34,
+     "reps": [
+      143.1,
+      144.7
+     ],
+     "gpu_util_pct": 81.3,
+     "cpu_cores_api": 0.23,
+     "cpu_cores_engine": 0.79
+    },
+    "4": {
+     "audio_s_per_s": 323.9,
+     "p50_ms": 116,
+     "p95_ms": 334,
+     "ttft_p50_ms": 53,
+     "reps": [
+      321.1,
+      326.7
+     ],
+     "gpu_util_pct": 90.7,
+     "cpu_cores_api": 0.45,
+     "cpu_cores_engine": 0.87
+    },
+    "16": {
+     "audio_s_per_s": 530.5,
+     "p50_ms": 282,
+     "p95_ms": 858,
+     "ttft_p50_ms": 95,
+     "reps": [
+      525.4,
+      535.7
+     ],
+     "gpu_util_pct": 94.2,
+     "cpu_cores_api": 0.58,
+     "cpu_cores_engine": 0.68
+    },
+    "64": {
+     "audio_s_per_s": 642.0,
+     "p50_ms": 1017,
+     "p95_ms": 2534,
+     "ttft_p50_ms": 347,
+     "reps": [
+      639.1,
+      644.8
+     ],
+     "gpu_util_pct": 97.2,
+     "cpu_cores_api": 0.68,
+     "cpu_cores_engine": 0.61
+    },
+    "256": {
+     "audio_s_per_s": 646.0,
+     "p50_ms": 3237,
+     "p95_ms": 11210,
+     "ttft_p50_ms": 446,
+     "reps": [
+      669.1,
+      622.9
+     ],
+     "gpu_util_pct": 99.8,
+     "cpu_cores_api": 0.72,
+     "cpu_cores_engine": 0.67
+    }
+   },
+   "peak": {
+    "audio_s_per_s": 646.0,
+    "n": 256
+   },
+   "sessions": 2,
+   "cgroup_mem_peak_gib": 15.83,
+   "longform": [
+    {
+     "wall_s": 25.3,
+     "rtf": 0.00182,
+     "wer": 18.67,
+     "cer": 4.72,
+     "asr_s": 20.2,
+     "timed": true
+    },
+    {
+     "wall_s": 25.2,
+     "rtf": 0.00181,
+     "wer": 18.65,
+     "cer": 4.72,
+     "asr_s": 20.0,
+     "timed": true
+    }
+   ],
+   "longform_mean_wall_s": 25.2,
+   "headline": false
+  },
+  "VS16-unpadded": {
+   "label": "Slim Voxtral bf16 unpadded",
+   "variant": "mnbt8192+sf",
+   "flags_over_base": [
+    "--max-num-batched-tokens 8192",
+    "soundfile-decode plugin (bench/plugins/sf_transcription)"
+   ],
+   "note": "unpadded serving (a separate vLLM plugin, not in this repository): FAILED its pre-registered accuracy gate (SVQ upper bound +0.29 vs +0.20 limit; 1 cap hit, 1 new loop clip); not used in any headline claim or image",
+   "levels": {
+    "1": {
+     "audio_s_per_s": 80.4,
+     "p50_ms": 126,
+     "p95_ms": 368,
+     "ttft_p50_ms": 34,
+     "reps": [
+      80.4,
+      80.4
+     ],
+     "gpu_util_pct": 91.5,
+     "cpu_cores_api": 0.13,
+     "cpu_cores_engine": 0.46
+    },
+    "4": {
+     "audio_s_per_s": 226.2,
+     "p50_ms": 172,
+     "p95_ms": 536,
+     "ttft_p50_ms": 48,
+     "reps": [
+      224.3,
+      228.1
+     ],
+     "gpu_util_pct": 96.0,
+     "cpu_cores_api": 0.32,
+     "cpu_cores_engine": 0.61
+    },
+    "16": {
+     "audio_s_per_s": 454.4,
+     "p50_ms": 329,
+     "p95_ms": 1109,
+     "ttft_p50_ms": 69,
+     "reps": [
+      452.4,
+      456.5
+     ],
+     "gpu_util_pct": 96.0,
+     "cpu_cores_api": 0.49,
+     "cpu_cores_engine": 0.66
+    },
+    "64": {
+     "audio_s_per_s": 617.3,
+     "p50_ms": 941,
+     "p95_ms": 3239,
+     "ttft_p50_ms": 149,
+     "reps": [
+      611.8,
+      622.8
+     ],
+     "gpu_util_pct": 99.4,
+     "cpu_cores_api": 0.65,
+     "cpu_cores_engine": 0.55
+    },
+    "256": {
+     "audio_s_per_s": 675.2,
+     "p50_ms": 3307,
+     "p95_ms": 11349,
+     "ttft_p50_ms": 431,
+     "reps": [
+      659.1,
+      691.4
+     ],
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.71,
+     "cpu_cores_engine": 0.52
+    }
+   },
+   "peak": {
+    "audio_s_per_s": 675.2,
+    "n": 256
+   },
+   "sessions": 2,
+   "cgroup_mem_peak_gib": 15.73,
+   "longform": [
+    {
+     "wall_s": 25.9,
+     "rtf": 0.00186,
+     "wer": 18.76,
+     "cer": 4.73,
+     "asr_s": 20.8,
+     "timed": true
+    },
+    {
+     "wall_s": 29.4,
+     "rtf": 0.00211,
+     "wer": 18.73,
+     "cer": 4.73,
+     "asr_s": 20.8,
+     "timed": true
+    }
+   ],
+   "longform_mean_wall_s": 27.6,
+   "headline": false
+  }
+ },
+ "screens": {
+  "TW@api4+mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 45.3,
+     "p50_ms": 239,
+     "p95_ms": 564,
+     "gpu_util_pct": 89.3,
+     "cpu_cores_api": 0.15
+    },
+    "64": {
+     "audio_s_per_s": 282.6,
+     "p50_ms": 2379,
+     "p95_ms": 6383,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.6
+    },
+    "256": {
+     "audio_s_per_s": 313.8,
+     "p50_ms": 7548,
+     "p95_ms": 19170,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.65
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 16.39
+  },
+  "TW@mnbt16384+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 44.9,
+     "p50_ms": 242,
+     "p95_ms": 565,
+     "gpu_util_pct": 87.9,
+     "cpu_cores_api": 0.15
+    },
+    "64": {
+     "audio_s_per_s": 285.1,
+     "p50_ms": 2400,
+     "p95_ms": 6360,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.53
+    },
+    "256": {
+     "audio_s_per_s": 317.0,
+     "p50_ms": 7404,
+     "p95_ms": 19176,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.6
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 14.64
+  },
+  "TW@mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 44.9,
+     "p50_ms": 241,
+     "p95_ms": 564,
+     "gpu_util_pct": 89.3,
+     "cpu_cores_api": 0.15
+    },
+    "64": {
+     "audio_s_per_s": 281.8,
+     "p50_ms": 2396,
+     "p95_ms": 6390,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.52
+    },
+    "256": {
+     "audio_s_per_s": 317.4,
+     "p50_ms": 7445,
+     "p95_ms": 19096,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.59
+    }
+   },
+   "sessions": 2,
+   "cgroup_mem_peak_gib": 14.72
+  },
+  "TW@mnbt8192+si4+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 45.3,
+     "p50_ms": 239,
+     "p95_ms": 563,
+     "gpu_util_pct": 89.9,
+     "cpu_cores_api": 0.13
+    },
+    "64": {
+     "audio_s_per_s": 282.5,
+     "p50_ms": 2392,
+     "p95_ms": 6375,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.45
+    },
+    "256": {
+     "audio_s_per_s": 315.1,
+     "p50_ms": 7462,
+     "p95_ms": 19252,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.48
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 14.61
+  },
+  "TW@mnbt8192+util92+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 44.9,
+     "p50_ms": 239,
+     "p95_ms": 563,
+     "gpu_util_pct": 86.8,
+     "cpu_cores_api": 0.15
+    },
+    "64": {
+     "audio_s_per_s": 280.7,
+     "p50_ms": 2421,
+     "p95_ms": 6357,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.54
+    },
+    "256": {
+     "audio_s_per_s": 317.3,
+     "p50_ms": 7316,
+     "p95_ms": 19568,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.59
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 14.6
+  },
+  "TW@mnbt8192": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 43.4,
+     "p50_ms": 244,
+     "p95_ms": 570,
+     "gpu_util_pct": 87.5,
+     "cpu_cores_api": 0.17
+    },
+    "64": {
+     "audio_s_per_s": 279.8,
+     "p50_ms": 2395,
+     "p95_ms": 6319,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.65
+    },
+    "256": {
+     "audio_s_per_s": 310.3,
+     "p50_ms": 7559,
+     "p95_ms": 19517,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.74
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 14.56
+  },
+  "VS4@api4+mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 123.1,
+     "p50_ms": 91,
+     "p95_ms": 188,
+     "gpu_util_pct": 89.0,
+     "cpu_cores_api": 0.2
+    },
+    "64": {
+     "audio_s_per_s": 290.7,
+     "p50_ms": 1894,
+     "p95_ms": 6581,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.35
+    },
+    "256": {
+     "audio_s_per_s": 321.8,
+     "p50_ms": 6432,
+     "p95_ms": 20551,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.34
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 10.71
+  },
+  "VS4@mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 123.2,
+     "p50_ms": 91,
+     "p95_ms": 187,
+     "gpu_util_pct": 89.2,
+     "cpu_cores_api": 0.2
+    },
+    "64": {
+     "audio_s_per_s": 289.6,
+     "p50_ms": 2007,
+     "p95_ms": 5776,
+     "gpu_util_pct": 99.9,
+     "cpu_cores_api": 0.32
+    },
+    "256": {
+     "audio_s_per_s": 321.6,
+     "p50_ms": 6388,
+     "p95_ms": 20532,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.34
+    }
+   },
+   "sessions": 2,
+   "cgroup_mem_peak_gib": 12.63
+  },
+  "VS4@mnbt8192+si4+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 122.6,
+     "p50_ms": 91,
+     "p95_ms": 188,
+     "gpu_util_pct": 88.2,
+     "cpu_cores_api": 0.18
+    },
+    "64": {
+     "audio_s_per_s": 279.4,
+     "p50_ms": 1826,
+     "p95_ms": 6187,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.29
+    },
+    "256": {
+     "audio_s_per_s": 321.7,
+     "p50_ms": 6282,
+     "p95_ms": 20892,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.3
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 9.17
+  },
+  "VS4-unpadded@api4+mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 144.7,
+     "p50_ms": 71,
+     "p95_ms": 184,
+     "gpu_util_pct": 83.2,
+     "cpu_cores_api": 0.23
+    },
+    "64": {
+     "audio_s_per_s": 626.4,
+     "p50_ms": 890,
+     "p95_ms": 3144,
+     "gpu_util_pct": 98.8,
+     "cpu_cores_api": 0.68
+    },
+    "256": {
+     "audio_s_per_s": 691.2,
+     "p50_ms": 3154,
+     "p95_ms": 10973,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.72
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 14.02
+  },
+  "VS4-unpadded@mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 144.7,
+     "p50_ms": 72,
+     "p95_ms": 184,
+     "gpu_util_pct": 80.8,
+     "cpu_cores_api": 0.22
+    },
+    "64": {
+     "audio_s_per_s": 669.9,
+     "p50_ms": 1018,
+     "p95_ms": 2494,
+     "gpu_util_pct": 97.5,
+     "cpu_cores_api": 0.67
+    },
+    "256": {
+     "audio_s_per_s": 690.5,
+     "p50_ms": 3173,
+     "p95_ms": 10998,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.7
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 12.46
+  },
+  "VS16-unpadded@api4+mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 80.4,
+     "p50_ms": 126,
+     "p95_ms": 368,
+     "gpu_util_pct": 89.4,
+     "cpu_cores_api": 0.13
+    },
+    "64": {
+     "audio_s_per_s": 618.5,
+     "p50_ms": 957,
+     "p95_ms": 3327,
+     "gpu_util_pct": 99.2,
+     "cpu_cores_api": 0.66
+    },
+    "256": {
+     "audio_s_per_s": 699.0,
+     "p50_ms": 3188,
+     "p95_ms": 11203,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.71
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 13.88
+  },
+  "R16@api4+mnbt8192+kvfp8+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 146.6,
+     "p50_ms": 73,
+     "p95_ms": 189,
+     "gpu_util_pct": 55.1,
+     "cpu_cores_api": 0.26
+    },
+    "64": {
+     "audio_s_per_s": 1391.9,
+     "p50_ms": 432,
+     "p95_ms": 1422,
+     "gpu_util_pct": 57.3,
+     "cpu_cores_api": 1.95
+    },
+    "256": {
+     "audio_s_per_s": 2244.7,
+     "p50_ms": 1014,
+     "p95_ms": 3656,
+     "gpu_util_pct": 78.2,
+     "cpu_cores_api": 3.11
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 11.62
+  },
+  "R16@api4+mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 168.7,
+     "p50_ms": 62,
+     "p95_ms": 156,
+     "gpu_util_pct": 65.8,
+     "cpu_cores_api": 0.3
+    },
+    "64": {
+     "audio_s_per_s": 1492.0,
+     "p50_ms": 403,
+     "p95_ms": 1323,
+     "gpu_util_pct": 68.1,
+     "cpu_cores_api": 2.09
+    },
+    "256": {
+     "audio_s_per_s": 1957.4,
+     "p50_ms": 1163,
+     "p95_ms": 4215,
+     "gpu_util_pct": 85.8,
+     "cpu_cores_api": 2.69
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 10.9
+  },
+  "R16@api4+mnbt8192+si4+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 166.4,
+     "p50_ms": 64,
+     "p95_ms": 160,
+     "gpu_util_pct": 60.2,
+     "cpu_cores_api": 0.28
+    },
+    "64": {
+     "audio_s_per_s": 1451.6,
+     "p50_ms": 408,
+     "p95_ms": 1390,
+     "gpu_util_pct": 68.6,
+     "cpu_cores_api": 1.91
+    },
+    "256": {
+     "audio_s_per_s": 1956.7,
+     "p50_ms": 1158,
+     "p95_ms": 4248,
+     "gpu_util_pct": 86.2,
+     "cpu_cores_api": 2.48
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 11.29
+  },
+  "R16@api4+mnbt8192+util78+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 166.8,
+     "p50_ms": 64,
+     "p95_ms": 162,
+     "gpu_util_pct": 63.0,
+     "cpu_cores_api": 0.3
+    },
+    "64": {
+     "audio_s_per_s": 1497.4,
+     "p50_ms": 414,
+     "p95_ms": 1323,
+     "gpu_util_pct": 66.5,
+     "cpu_cores_api": 2.09
+    },
+    "256": {
+     "audio_s_per_s": 1954.0,
+     "p50_ms": 1157,
+     "p95_ms": 4253,
+     "gpu_util_pct": 85.7,
+     "cpu_cores_api": 2.67
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 11.29
+  },
+  "R16@api4+rw2+mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 166.3,
+     "p50_ms": 64,
+     "p95_ms": 161,
+     "gpu_util_pct": 64.1,
+     "cpu_cores_api": 0.3
+    },
+    "64": {
+     "audio_s_per_s": 1470.5,
+     "p50_ms": 408,
+     "p95_ms": 1351,
+     "gpu_util_pct": 67.5,
+     "cpu_cores_api": 2.07
+    },
+    "256": {
+     "audio_s_per_s": 1951.5,
+     "p50_ms": 1160,
+     "p95_ms": 4232,
+     "gpu_util_pct": 85.8,
+     "cpu_cores_api": 2.66
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 10.92
+  },
+  "R16@mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 166.7,
+     "p50_ms": 64,
+     "p95_ms": 161,
+     "gpu_util_pct": 61.4,
+     "cpu_cores_api": 0.3
+    },
+    "64": {
+     "audio_s_per_s": 1461.0,
+     "p50_ms": 484,
+     "p95_ms": 1110,
+     "gpu_util_pct": 71.2,
+     "cpu_cores_api": 1.92
+    },
+    "256": {
+     "audio_s_per_s": 1748.5,
+     "p50_ms": 1477,
+     "p95_ms": 3658,
+     "gpu_util_pct": 80.3,
+     "cpu_cores_api": 2.44
+    }
+   },
+   "sessions": 2,
+   "cgroup_mem_peak_gib": 9.52
+  },
+  "VS16@api4+mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 72.0,
+     "p50_ms": 146,
+     "p95_ms": 385,
+     "gpu_util_pct": 92.9,
+     "cpu_cores_api": 0.13
+    },
+    "64": {
+     "audio_s_per_s": 299.1,
+     "p50_ms": 1861,
+     "p95_ms": 6472,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.36
+    },
+    "256": {
+     "audio_s_per_s": 331.2,
+     "p50_ms": 6080,
+     "p95_ms": 19971,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.36
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 19.54
+  },
+  "VS16@mnbt8192+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 72.7,
+     "p50_ms": 146,
+     "p95_ms": 381,
+     "gpu_util_pct": 94.5,
+     "cpu_cores_api": 0.12
+    },
+    "64": {
+     "audio_s_per_s": 303.9,
+     "p50_ms": 1885,
+     "p95_ms": 6420,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.33
+    },
+    "256": {
+     "audio_s_per_s": 330.0,
+     "p50_ms": 6195,
+     "p95_ms": 20281,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.34
+    }
+   },
+   "sessions": 2,
+   "cgroup_mem_peak_gib": 18.12
+  },
+  "VS16@mnbt8192+si4+sf": {
+   "levels": {
+    "1": {
+     "audio_s_per_s": 72.7,
+     "p50_ms": 146,
+     "p95_ms": 380,
+     "gpu_util_pct": 93.8,
+     "cpu_cores_api": 0.12
+    },
+    "64": {
+     "audio_s_per_s": 296.1,
+     "p50_ms": 1890,
+     "p95_ms": 6513,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.29
+    },
+    "256": {
+     "audio_s_per_s": 333.1,
+     "p50_ms": 6255,
+     "p95_ms": 20362,
+     "gpu_util_pct": 100.0,
+     "cpu_cores_api": 0.31
+    }
+   },
+   "sessions": 1,
+   "cgroup_mem_peak_gib": 18.03
+  }
+ },
+ "vs16_job": {
+  "what": "VS16 (Slim Voxtral bf16) was added after the original track, in one job on the same harness: one NVIDIA GPU, vLLM 0.34.0, the same CPU and RAM allocation, OMP_NUM_THREADS=1, same workload, base flags, load generator and screen rule. Screens, the 2-session final and the long-form pass ran in that job, plus a short Whisper (TW) anchor to show host drift.",
+  "screen_verdicts": {
+   "arm": "VS16",
+   "rule": ">= +5 % audio-s/s at N=256 vs baseline AND N=1 p95 <= +5 % vs baseline",
+   "baseline": "mnbt8192+sf",
+   "baseline_stats": {
+    "sessions": 2,
+    "n256_audio_s_per_s": 330.0,
+    "n1_p95_ms": 380.9,
+    "n1_audio_s_per_s": 72.7,
+    "n256_reps": [
+     325.8,
+     334.2
+    ],
+    "n1_p95_reps": [
+     379.9,
+     381.9
+    ]
+   },
+   "levers": {
+    "api4+mnbt8192+sf": {
+     "sessions": 1,
+     "n256_audio_s_per_s": 331.2,
+     "n1_p95_ms": 385.3,
+     "n1_audio_s_per_s": 72.0,
+     "n256_reps": [
+      331.2
+     ],
+     "n1_p95_reps": [
+      385.3
+     ],
+     "gain_n256_pct": 0.4,
+     "n1_p95_change_pct": 1.2,
+     "verdict": "no gain"
+    },
+    "mnbt8192+si4+sf": {
+     "sessions": 1,
+     "n256_audio_s_per_s": 333.1,
+     "n1_p95_ms": 379.6,
+     "n1_audio_s_per_s": 72.7,
+     "n256_reps": [
+      333.1
+     ],
+     "n1_p95_reps": [
+      379.6
+     ],
+     "gain_n256_pct": 0.9,
+     "n1_p95_change_pct": -0.3,
+     "verdict": "no gain"
+    }
+   },
+   "infra": [],
+   "winner": "mnbt8192+sf"
+  },
+  "tw_anchor_same_job": {
+   "variant": "mnbt8192+sf",
+   "sessions": 1,
+   "levels": {
+    "1": {
+     "audio_s_per_s": 45.6,
+     "p50_ms": 237,
+     "p95_ms": 558,
+     "published_final_audio_s_per_s": 44.9,
+     "vs_published_final_pct": 1.6,
+     "published_screen_audio_s_per_s": 44.9,
+     "vs_published_screen_pct": 1.6,
+     "published_final_p50_ms": 242,
+     "published_final_p95_ms": 564
+    },
+    "256": {
+     "audio_s_per_s": 313.8,
+     "p50_ms": 8282,
+     "p95_ms": 21887,
+     "published_final_audio_s_per_s": 311.6,
+     "vs_published_final_pct": 0.7,
+     "published_screen_audio_s_per_s": 317.4,
+     "vs_published_screen_pct": -1.1,
+     "published_final_p50_ms": 7402,
+     "published_final_p95_ms": 19376
+    }
+   },
+   "note": "drift check only; Whisper's published numbers stay as they are"
+  },
+  "conditions": {
+   "gpu": "NVIDIA GPU",
+   "vllm": "0.34.0",
+   "torch": "2.14.0+cu130",
+   "harness_identical_to_original_track": true
+  },
+  "model_identity": {
+   "repo": "ehzawad/Voxtral-Mini-Slim-bn (main)",
+   "weights_sha256_match": true
+  }
+ }
+}

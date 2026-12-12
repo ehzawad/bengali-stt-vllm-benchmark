@@ -1,0 +1,484 @@
+{
+ "what": "148 clips of the mixed panel from Karya's sanmati-stories corpus were removed from every per-utterance file of this set: their licence (Karya Public License, KPL BY-NC-SA-FS) does not fit a public release of transcripts. The published mixed_panel numbers were computed on all 1,917 clips. To keep the published point WER / CER recomputable, this file keeps their ids (rows) and, per model, the summed view-D counts of the removed clips: D_totals = [word errors, reference words, char errors, reference chars]. score_accuracy.py adds them to the shipped clips' counts; the bootstrap intervals need the per-clip counts and are not recomputable.",
+ "n": 148,
+ "stratum": "in_read",
+ "source": "Karya, sanmati-stories (Hugging Face: karya/sanmati-stories)",
+ "D_totals": {
+  "R16": [
+   774,
+   2909,
+   2408,
+   16434
+  ],
+  "R8": [
+   780,
+   2909,
+   2420,
+   16434
+  ],
+  "VS16": [
+   824,
+   2909,
+   2426,
+   16434
+  ],
+  "VS4": [
+   819,
+   2909,
+   2443,
+   16434
+  ],
+  "TW": [
+   884,
+   2909,
+   2535,
+   16434
+  ]
+ },
+ "rows": [
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000001"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000002"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000003"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000004"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000005"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000006"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000007"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000008"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000009"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000010"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000011"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000012"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000013"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000014"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000015"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000016"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000017"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000018"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000019"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000020"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000021"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000022"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000023"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000024"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000025"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000026"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000027"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000028"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000029"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000030"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000031"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000032"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000033"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000034"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000035"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000036"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000037"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000038"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000039"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000040"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000041"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000042"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000043"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000044"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000045"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000046"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000047"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000048"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000049"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000050"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000051"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000052"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000053"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000054"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000055"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000056"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000057"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000058"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000059"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000060"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000061"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000062"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000063"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000064"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000065"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000066"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000067"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000068"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000069"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000070"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000071"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000072"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000073"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000074"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000075"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000076"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000077"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000078"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000079"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000080"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000081"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000082"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000083"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000084"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000085"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000086"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000087"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000088"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000089"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000090"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000091"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000092"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000093"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000094"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000095"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000096"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000097"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000098"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000099"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000100"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000101"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000102"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000103"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000104"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000105"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000106"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000107"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000108"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000109"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000110"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000111"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000112"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000113"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000114"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000115"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000116"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000117"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000118"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000119"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000120"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000121"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000122"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000123"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000124"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000125"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000126"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000127"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000128"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000129"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000130"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000131"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000132"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000133"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000134"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000135"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000136"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000137"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000138"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000139"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000140"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000141"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000142"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000143"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000144"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000145"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000146"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000147"
+  },
+  {
+   "id": "mixed_panel/in_read/karya_sanmati_bn_000148"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "tag": "lat600a-p1",
+ "arms": "ehzawad/Rumble-2-Flash-bn+tpw:1.313 ehzawad/Rumble-2-Flash-bn-FP8+tpw:1.313 ehzawad/Voxtral-Mini-Slim-bn ehzawad/Voxtral-Mini-Slim-bn-NVFP4",
+ "blocks": 1,
+ "failed_runs": 0,
+ "invalid_runs": 0,
+ "yielded": 0,
+ "gpu_util": 0.85
+}

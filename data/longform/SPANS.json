@@ -1,0 +1,70 @@
+{
+ "f_monihara": {
+  "start_word": 3,
+  "end_word": 4548,
+  "ref_words": 4545,
+  "anchors": 2927,
+  "hyp_4grams_anchored": 0.628,
+  "first_anchor": [
+   7,
+   3
+  ],
+  "last_anchor": [
+   4657,
+   4544
+  ],
+  "anchor": "frozen once from an earlier decode (VAD pieces); identical for every model",
+  "book_words": 4553
+ },
+ "f_atithi": {
+  "start_word": 0,
+  "end_word": 4987,
+  "ref_words": 4987,
+  "anchors": 3280,
+  "hyp_4grams_anchored": 0.642,
+  "first_anchor": [
+   3,
+   0
+  ],
+  "last_anchor": [
+   5099,
+   4983
+  ],
+  "anchor": "frozen once from an earlier decode (VAD pieces); identical for every model",
+  "book_words": 4998
+ },
+ "m_pather": {
+  "start_word": 10,
+  "end_word": 6236,
+  "ref_words": 6226,
+  "anchors": 2389,
+  "hyp_4grams_anchored": 0.368,
+  "first_anchor": [
+   252,
+   10
+  ],
+  "last_anchor": [
+   6414,
+   6232
+  ],
+  "anchor": "frozen once from an earlier decode (VAD pieces); identical for every model",
+  "book_words": 40544
+ },
+ "m_chander": {
+  "start_word": 0,
+  "end_word": 5658,
+  "ref_words": 5658,
+  "anchors": 2249,
+  "hyp_4grams_anchored": 0.396,
+  "first_anchor": [
+   17,
+   0
+  ],
+  "last_anchor": [
+   5634,
+   5654
+  ],
+  "anchor": "frozen once from an earlier decode (VAD pieces); identical for every model",
+  "book_words": 16394
+ }
+}
